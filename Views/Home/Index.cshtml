@@ -1,0 +1,113 @@
+﻿@{
+    ViewData["Title"] = "Operations Hub";
+}
+
+<div class="container my-5 pt-4">
+    <div class="row align-items-center justify-content-between">
+        <div class="col-lg-7 text-start">
+            <div class="d-inline-flex align-items-center gap-2 px-3 py-1.5 rounded-pill mb-3 font-weight-bold tracking-wide text-uppercase shadow-sm border border-success border-opacity-25" style="background: linear-gradient(135deg, #e8f5e9, #f1f8e9); color: #1b5e20; font-size: 0.75rem;">
+                <span class="animate-pulse-dot"></span> Next-Gen Micro-Enterprise ERP
+            </div>
+            <h1 class="display-3 font-weight-bold text-dark mb-3 tracking-tight" style="line-height: 1.1;">
+                Kudumbashree <br /><span class="text-gradient">Operations Hub</span>
+            </h1>
+            <p class="fs-5 text-muted mb-4" style="max-width: 600px; font-weight: 400; line-height: 1.6;">
+                A unified, data-driven cloud suite tracking localized small-batch production pipelines, active inventory limits, and automated event billing.
+            </p>
+        </div>
+
+        <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="card border-0 shadow-sm rounded-4 p-4 bg-white border-start border-4 border-success">
+                <h6 class="text-uppercase tracking-wider text-muted small font-weight-bold mb-3">System Architecture</h6>
+                <div class="d-flex flex-column gap-3">
+                    <div class="d-flex align-items-center justify-content-between pb-2 border-bottom border-light">
+                        <span class="text-secondary small">Engine Platform</span>
+                        <span class="badge bg-light text-dark font-weight-bold border">.NET Core MVC</span>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between pb-2 border-bottom border-light">
+                        <span class="text-secondary small">Data Mapping</span>
+                        <span class="badge bg-light text-dark font-weight-bold border">EF Core ORM</span>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between">
+                        <span class="text-secondary small">Database Storage</span>
+                        <span class="badge bg-light text-success font-weight-bold border border-success border-opacity-25">SQL Server</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mb-5 pb-4">
+    <div class="row g-4">
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 rounded-4 shadow-sm position-relative overflow-hidden group-card bg-white">
+                <div class="card-gradient-overlay bg-success"></div>
+                <div class="card-body p-5 d-flex flex-column position-relative z-index-2">
+                    <div class="icon-box rounded-3 bg-light text-success mb-4 d-flex align-items-center justify-content-center shadow-sm" style="width: 56px; height: 56px; font-size: 1.5rem;">
+                        📦
+                    </div>
+                    <h3 class="fw-bold text-dark mb-2">Production & Inventory</h3>
+                    <p class="text-muted flex-grow-1 mb-4" style="font-size: 0.95rem; line-height: 1.5;">
+                        Track small-batch production runs, configure automated low-stock safety limits, and analyze real-time restock operational alerts.
+                    </p>
+                    <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                        <span class="text-muted small">Threshold Enabled</span>
+                        <a asp-controller="Products" asp-action="Index" class="btn btn-success fw-bold px-4 rounded-3 shadow-sm py-2">
+                            Manage Stock →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 rounded-4 shadow-sm position-relative overflow-hidden group-card bg-white">
+                <div class="card-gradient-overlay bg-primary"></div>
+                <div class="card-body p-5 d-flex flex-column position-relative z-index-2">
+                    <div class="icon-box rounded-3 bg-light text-primary mb-4 d-flex align-items-center justify-content-center shadow-sm" style="width: 56px; height: 56px; font-size: 1.5rem;">
+                        🍽️
+                    </div>
+                    <h3 class="fw-bold text-dark mb-2">Catering Order Desk</h3>
+                    <p class="text-muted flex-grow-1 mb-4" style="font-size: 0.95rem; line-height: 1.5;">
+                        Register regional community feast bookings, configure customizable meal packages, and process dynamic billing invoice structures.
+                    </p>
+                    <div class="d-flex align-items-center justify-content-between mt-auto pt-3 border-top border-light">
+                        <span class="text-muted small">Auto-Billing Active</span>
+                        <a asp-controller="Catering" asp-action="Index" class="btn btn-primary fw-bold px-4 rounded-3 shadow-sm py-2">
+                            Open Ledger →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    /* Premium Text Gradient Effect */
+    .text-gradient {
+        background: linear-gradient(135deg, #198754, #0d6efd);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    /* Live Pulsing Dot Indicator */
+    .animate-pulse-dot {
+        width: 8px;
+        height: 8px;
+        background-color: #198754;
+        border-radius: 50%;
+        display: inline-block;
+        animation: pulse 1.8s infinite ease-in-out;
+    }
+
+    /* Modern Card Hover Dynamics */
+    .group-card {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(0, 0, 0, 0.03) !important;
+    }
+
+    .group-card
